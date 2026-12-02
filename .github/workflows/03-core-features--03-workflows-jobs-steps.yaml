@@ -10,10 +10,12 @@ jobs:
       - run: echo "one or more steps"
       - run: echo "which run sequentially"
       - run: echo "within the same compute environment"
+        shell: bash
   job-2:
     runs-on: ubuntu-24.04
     steps:
       - run: echo "Multiple jobs can run in parallel"
+        shell: bash
   job-3:
     runs-on: ubuntu-24.04
     needs:
@@ -21,6 +23,7 @@ jobs:
       - job-2
     steps:
       - run: echo "They can also depend on one another..."
+        shell: bash
   job-4:
     runs-on: ubuntu-24.04
     needs:
@@ -28,3 +31,4 @@ jobs:
       - job-3
     steps:
       - run: echo "...to form a directed acyclic graph (DAG)"
+        shell: bash

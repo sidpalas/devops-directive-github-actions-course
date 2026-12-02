@@ -1,6 +1,7 @@
 name: Hello World
 
 on:
+  #this workflow will run when manually triggered from the Actions tab in GitHub
   workflow_dispatch:
 
 jobs:
