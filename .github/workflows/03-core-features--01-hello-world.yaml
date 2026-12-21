@@ -1,10 +1,10 @@
 name: Hello World
 
-on:
-  workflow_dispatch:
+on:  # github actions
+  workflow_dispatch:  # manual event
 
 jobs:
   say-hello-inline-bash:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-24.04 # runner - external servers
     steps:
-      - run: echo "Hello from an inline bash script in a GitHub Action Workflow!"
+      - run: echo "Hello from an inline bash script in a GitHub Action Workflow!" 
