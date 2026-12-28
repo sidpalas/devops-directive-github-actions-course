@@ -1,0 +1,1 @@
+alterado, roubado, salgado.
