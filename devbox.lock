@@ -2,50 +2,40 @@
   "lockfile_version": "1",
   "packages": {
     "act@latest": {
-      "last_modified": "2025-07-13T22:45:35Z",
-      "resolved": "github:NixOS/nixpkgs/a421ac6595024edcfbb1ef950a3712b89161c359#act",
+      "last_modified": "2026-12-31T06:48:56Z",
+      "resolved": "github:NixOS/nixpkgs/2996381a2e5e795cb45c4fa0d24255d4684a71f1#act",
       "source": "devbox-search",
-      "version": "0.2.79",
+      "version": "0.2.99",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/nvpxxv56r52ssgy1l6p2x74gf1k6hqv0-act-0.2.79",
+              "path": "/nix/store/92j9kqpg12w2gl1lp8zd958aq0cx1gxl-act-0.2.99",
               "default": true
             }
           ],
-          "store_path": "/nix/store/nvpxxv56r52ssgy1l6p2x74gf1k6hqv0-act-0.2.79"
+          "store_path": "/nix/store/92j9kqpg12w2gl1lp8zd958aq0cx1gxl-act-0.2.99"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/pj6gkqa595f1mvnbhdds408rs0knwqgq-act-0.2.79",
+              "path": "/nix/store/52fg5z9i1zv8734qa10pbdpjir1242xc-act-0.2.99",
               "default": true
             }
           ],
-          "store_path": "/nix/store/pj6gkqa595f1mvnbhdds408rs0knwqgq-act-0.2.79"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/23yy9frqsf3ik5vlmzvca4bjxhw2fwib-act-0.2.79",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/23yy9frqsf3ik5vlmzvca4bjxhw2fwib-act-0.2.79"
+          "store_path": "/nix/store/52fg5z9i1zv8734qa10pbdpjir1242xc-act-0.2.99"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/lr421gvh4ppp7is4w9spvg6f867dl3pd-act-0.2.79",
+              "path": "/nix/store/ggl994brjcxa5imch9lwasidbscxlkd1-act-0.2.99",
               "default": true
             }
           ],
-          "store_path": "/nix/store/lr421gvh4ppp7is4w9spvg6f867dl3pd-act-0.2.79"
+          "store_path": "/nix/store/ggl994brjcxa5imch9lwasidbscxlkd1-act-0.2.99"
         }
       }
     },
@@ -847,7 +837,7 @@
     },
     "nodejs_20@latest": {
       "last_modified": "2025-07-22T02:38:50Z",
-      "plugin_version": "0.0.2",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/83e677f31c84212343f4cc553bab85c2efcad60a#nodejs_20",
       "source": "devbox-search",
       "version": "20.19.4",
@@ -928,7 +918,7 @@
     },
     "poetry@latest": {
       "last_modified": "2025-07-24T15:00:16Z",
-      "plugin_version": "0.0.4",
+      "plugin_version": "0.0.6",
       "resolved": "github:NixOS/nixpkgs/b74a30dbc0a72e20df07d43109339f780b439291#poetry",
       "source": "devbox-search",
       "version": "2.1.3",
@@ -993,7 +983,7 @@
     },
     "python312@latest": {
       "last_modified": "2025-07-13T22:45:35Z",
-      "plugin_version": "0.0.4",
+      "plugin_version": "0.0.5",
       "resolved": "github:NixOS/nixpkgs/a421ac6595024edcfbb1ef950a3712b89161c359#python312",
       "source": "devbox-search",
       "version": "3.12.11",
