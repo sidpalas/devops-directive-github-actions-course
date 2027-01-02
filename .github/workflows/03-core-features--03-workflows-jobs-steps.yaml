@@ -10,6 +10,8 @@ jobs:
       - run: echo "one or more steps"
       - run: echo "which run sequentially"
       - run: echo "within the same compute environment"
+    needs:
+      - job-2
   job-2:
     runs-on: ubuntu-24.04
     steps:
